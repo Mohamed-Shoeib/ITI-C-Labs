@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CRIZMA MEGA STORE\\source\\repos\\Advanced C# Day 3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66D85041-8FA8-4C4F-952B-6736964A8DF8}|Demo 2\\Demo 2.csproj|c:\\users\\crizma mega store\\source\\repos\\advanced c# day 3\\demo 2\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66D85041-8FA8-4C4F-952B-6736964A8DF8}|Demo 2\\Demo 2.csproj|solutionrelative:demo 2\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66D85041-8FA8-4C4F-952B-6736964A8DF8}|Demo 2\\Demo 2.csproj|c:\\users\\crizma mega store\\source\\repos\\advanced c# day 3\\demo 2\\club.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66D85041-8FA8-4C4F-952B-6736964A8DF8}|Demo 2\\Demo 2.csproj|solutionrelative:demo 2\\club.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66D85041-8FA8-4C4F-952B-6736964A8DF8}|Demo 2\\Demo 2.csproj|c:\\users\\crizma mega store\\source\\repos\\advanced c# day 3\\demo 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66D85041-8FA8-4C4F-952B-6736964A8DF8}|Demo 2\\Demo 2.csproj|solutionrelative:demo 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66D85041-8FA8-4C4F-952B-6736964A8DF8}|Demo 2\\Demo 2.csproj|c:\\users\\crizma mega store\\source\\repos\\advanced c# day 3\\demo 2\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66D85041-8FA8-4C4F-952B-6736964A8DF8}|Demo 2\\Demo 2.csproj|solutionrelative:demo 2\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Club.cs",
+              "DocumentMoniker": "C:\\Users\\CRIZMA MEGA STORE\\source\\repos\\Advanced C# Day 3\\Demo 2\\Club.cs",
+              "RelativeDocumentMoniker": "Demo 2\\Club.cs",
+              "ToolTip": "C:\\Users\\CRIZMA MEGA STORE\\source\\repos\\Advanced C# Day 3\\Demo 2\\Club.cs",
+              "RelativeToolTip": "Demo 2\\Club.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T21:29:49.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\CRIZMA MEGA STORE\\source\\repos\\Advanced C# Day 3\\Demo 2\\Department.cs",
+              "RelativeDocumentMoniker": "Demo 2\\Department.cs",
+              "ToolTip": "C:\\Users\\CRIZMA MEGA STORE\\source\\repos\\Advanced C# Day 3\\Demo 2\\Department.cs",
+              "RelativeToolTip": "Demo 2\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T21:07:45.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\CRIZMA MEGA STORE\\source\\repos\\Advanced C# Day 3\\Demo 2\\Student.cs",
+              "RelativeDocumentMoniker": "Demo 2\\Student.cs",
+              "ToolTip": "C:\\Users\\CRIZMA MEGA STORE\\source\\repos\\Advanced C# Day 3\\Demo 2\\Student.cs",
+              "RelativeToolTip": "Demo 2\\Student.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswDYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T21:01:11.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CRIZMA MEGA STORE\\source\\repos\\Advanced C# Day 3\\Demo 2\\Program.cs",
+              "RelativeDocumentMoniker": "Demo 2\\Program.cs",
+              "ToolTip": "C:\\Users\\CRIZMA MEGA STORE\\source\\repos\\Advanced C# Day 3\\Demo 2\\Program.cs",
+              "RelativeToolTip": "Demo 2\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T21:00:58.413Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

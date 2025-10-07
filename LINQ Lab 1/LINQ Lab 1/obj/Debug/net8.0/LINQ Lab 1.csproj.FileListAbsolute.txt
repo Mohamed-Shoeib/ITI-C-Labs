@@ -1,0 +1,14 @@
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\bin\Debug\net8.0\LINQ Lab 1.exe
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\bin\Debug\net8.0\LINQ Lab 1.deps.json
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\bin\Debug\net8.0\LINQ Lab 1.runtimeconfig.json
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\bin\Debug\net8.0\LINQ Lab 1.dll
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\bin\Debug\net8.0\LINQ Lab 1.pdb
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\obj\Debug\net8.0\LINQ Lab 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\obj\Debug\net8.0\LINQ Lab 1.AssemblyInfoInputs.cache
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\obj\Debug\net8.0\LINQ Lab 1.AssemblyInfo.cs
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\obj\Debug\net8.0\LINQ Lab 1.csproj.CoreCompileInputs.cache
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\obj\Debug\net8.0\LINQ Lab 1.dll
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\obj\Debug\net8.0\refint\LINQ Lab 1.dll
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\obj\Debug\net8.0\LINQ Lab 1.pdb
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\obj\Debug\net8.0\LINQ Lab 1.genruntimeconfig.cache
+C:\Users\CRIZMA MEGA STORE\source\repos\LINQ Lab 1\LINQ Lab 1\obj\Debug\net8.0\ref\LINQ Lab 1.dll

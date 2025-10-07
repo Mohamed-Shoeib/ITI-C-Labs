@@ -1,0 +1,14 @@
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\bin\Debug\net8.0\Advanced C# Day 3.exe
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\bin\Debug\net8.0\Advanced C# Day 3.deps.json
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\bin\Debug\net8.0\Advanced C# Day 3.runtimeconfig.json
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\bin\Debug\net8.0\Advanced C# Day 3.dll
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\bin\Debug\net8.0\Advanced C# Day 3.pdb
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\obj\Debug\net8.0\Advanced C# Day 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\obj\Debug\net8.0\Advanced C# Day 3.AssemblyInfoInputs.cache
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\obj\Debug\net8.0\Advanced C# Day 3.AssemblyInfo.cs
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\obj\Debug\net8.0\Advanced C# Day 3.csproj.CoreCompileInputs.cache
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\obj\Debug\net8.0\Advanced C# Day 3.dll
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\obj\Debug\net8.0\refint\Advanced C# Day 3.dll
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\obj\Debug\net8.0\Advanced C# Day 3.pdb
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\obj\Debug\net8.0\Advanced C# Day 3.genruntimeconfig.cache
+C:\Users\CRIZMA MEGA STORE\source\repos\Advanced C# Day 3\Advanced C# Day 3\obj\Debug\net8.0\ref\Advanced C# Day 3.dll
